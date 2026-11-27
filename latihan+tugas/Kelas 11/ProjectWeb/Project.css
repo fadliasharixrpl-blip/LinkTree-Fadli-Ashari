@@ -1,0 +1,80 @@
+body {
+  background: linear-gradient(-45deg, #300c2d, #390b52, #300c1f, #350438);
+  background-size: 400% 400%; /*area gradasi 400 biar animasi bisa digeser*/
+  animation: gradasiMulus 15s infinite;
+  min-height: 100vh; /*biar bg fullscreen*/
+  margin: 0; /*hpus jarak biar banner bisa nempel di sisi atas*/
+}
+
+@keyframes gradasiMulus {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.dashboard-header {
+    background-color: black;
+    padding: 1px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.logo {
+  width: 40px;
+  height: auto;
+}
+
+.logo-text {
+  font-size: 17px;
+  padding: 5px;
+  font-family: 'fontweb', sans-serif;
+  color: white;
+}
+
+@font-face {
+  font-family: 'fontweb';
+  src: url('fonts/cityburn.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+.bottom-nav {
+  display: flex;
+  align-items: center;
+  background-color: black;
+  padding: 10px 6px;
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 50px;
+}
+
+.nav-item {
+  text-decoration: none;
+  color: white; /* Warna teks tidak aktif */
+  font-size: 10px;
+  font-family: 'fontweb', sans-serif;
+  font-weight: 500;
+  padding: 5px 10px;
+  border-radius: 50px;
+  transition: all 0.1s ease-in-out;
+}
+
+.nav-item:hover {
+  color: white;
+  background-color: rgba(53, 4, 56, 0.75);
+}

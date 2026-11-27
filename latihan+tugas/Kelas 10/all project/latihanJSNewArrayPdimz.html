@@ -1,0 +1,23 @@
+<script type="text/javascript">
+var siswa=["Fadli", "Ade", "Mario"];
+document.write("Data Siswa Pertama: "+siswa[0]+"<br>");
+document.write("Data Siswa Kedua: "+siswa[1]+"<br>");
+document.write("Data Siswa Ketiga: "+siswa[2]+"<br>"+"<br>");
+
+var nama;
+
+x=1;
+while (x<=3)
+  {
+    nama=prompt("Masukan Nama Siswa ke-"+x);
+    siswa[x]=nama;
+    x++
+  }
+  
+x=1;
+while (x<=3)
+  {
+    document.write("Nama Siswa ke-"+x+": "+siswa[x]+"<br>");
+    x++;
+  }
+</script>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sistem Pemesanan Barang</title>
+</head>
+<body>
+
+<script>
+    document.write("<h2>Underground Syndrome</h2>");
+
+    // Input nama
+    var nama=prompt("Masukkan Nama Anda:");
+    document.write("Nama Pembeli: "+nama+"<br>");
+
+    // Pilih barang
+    var barang=prompt("Pilih Barang (Angkanya aja):\n1. Ushanka Hat\n2. Alt Scraf\n3. Tuff Baggy Jeans\n4. Tuff Jorts Jeans\n5. Long Sleeve Shirt").trim();
+    var hargaBarang=0;
+    var namaBarang="";
+
+    if (barang=="1") {
+        namaBarang="Ushanka Hat";
+        hargaBarang=199000;
+    } else if (barang=="2") {
+        namaBarang="Alt Scraf";
+        hargaBarang=99000;
+    } else if (barang=="3") {
+        namaBarang="Tuff Baggy Jeans";
+        hargaBarang=299000;
+    } else if (barang=="4") {
+        namaBarang="Tuff Jorts Jeans";
+        hargaBarang=249000;
+    } else if (barang=="5") {
+        namaBarang="Long Sleeve Shirt";
+        hargaBarang=69000;
+    } else {
+        namaBarang="Tidak tersedia";
+    }
+
+    document.write("Barang: "+namaBarang+"<br>");
+
+    // Pilih ukuran
+    var ukuran=prompt("Pilih Ukuran (Kapital): S / M / L").trim().toUpperCase();
+    var hargaUkuran=0;
+
+    if (ukuran ="S"){
+        hargaUkuran=10000;
+    } else if (ukuran=="M"){
+        hargaUkuran=15000;
+    } else if (ukuran=="L"){
+        hargaUkuran=20000;
+    }
+
+    document.write("Ukuran: "+ukuran+"<br>");
+
+    // Pilih warna
+    var warna=prompt("Pilih Warna: Abu / Hitam / Putih / Biru Tua / dll");
+    document.write("Warna: "+warna+"<br>");
+
+    // Jumlah beli
+    var jumlah=parseInt(prompt("Masukkan jumlah beli:"));
+    document.write("Jumlah: "+jumlah+"<br>");
+    
+    // Metode pembayaran
+    var metode=prompt("Pilih Metode Pembayaran (Qris, E-money, Bank)");
+    document.write("Metode Pembayaran: "+metode+"<br>");
+    
+    // Ongkir
+    var jarak=prompt("Masukan jarak rumahmu dari store kami di alamat jl. Ahmed Gouhr (dalam KM):");
+    var ongkir=jarak*5000;
+    document.write("Ongkir: "+ongkir+"<br>");
+
+    // Hitung subtotal
+    var subtotal=(hargaBarang+hargaUkuran)*jumlah;
+    document.write("Subtotal: Rp "+subtotal+"<br>");
+
+    // Diskon
+    var diskon=5000;
+    if (jumlah>=1) {
+        diskon=subtotal*0.10;
+    } else if (jumlah==1) {
+        diskon=subtotal*0.05;
+    }
+    document.write("Diskon: Rp "+diskon+"<br>");
+
+    var total=subtotal-diskon;
+    document.write("Total Bayar: Rp "+total+"");
+</script>
+
+</body>
+</html>

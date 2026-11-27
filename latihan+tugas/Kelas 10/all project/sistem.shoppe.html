@@ -1,0 +1,21 @@
+<script>
+
+var Barang=prompt("Pilih Pakaian (Tshirt classic, Tshirt cut boxy, Kemeja lengan panjang, Kemeja lengan Pendek)");
+var Harga=prompt("Pilih Harga Barang (50000-150000)");
+var Ukuran=prompt("Pilih Ukuran(S, M, L, XL)");
+var Warna=prompt("Pilih Warna (Hitam, Putih, Biru Tua, dll");
+var Motif=prompt("Pilih Motif (Tengkorak, Cybersigilism, Garis-garis,dll)");
+var Jumlah=prompt("Masukan Jumlah Barang/QTY (1-10)");
+var Alamat=prompt("Masukan Alamat");
+var Kurir=prompt("Pilih Kurir (Reguler, Express, Extra Express)");
+var Voucher=prompt("Pilih Voucher (5000-10000)");
+var Metode=prompt("Pilih Metode Pembayaran (Qris, E-money, Bank)");
+var Jarak=prompt("Masukan Jarak 1-10 (km)");
+
+Ongkir=Jarak*1000;
+
+TotalBayar=Harga*Jumlah+Ongkir-Voucher;
+
+document.write("DESKRIPSI PESANAN"+"<br>"+"<br>"+"Barang : "+Barang+"<br>"+"Harga Pakaian : "+Harga+"<br>"+"Ukuran Pakaian : "+Ukuran+"<br>"+"Warna : "+Warna+"<br>"+"Motif : "+Motif+"<br>"+"Jumlah : "+Jumlah+"<br>"+"Alamat : "+Alamat+"<br>"+"Kurir : "+Kurir+"<br>"+"Voucher : "+Voucher+"<br>"+"Metode Pembayaran : "+Metode+"<<br>"+"Jarak = "+Jarak+"<br>"+"Ongkir = "+Ongkir+"<br>"+"Total Bayar = "+TotalBayar+"<br>"+"Kode Pembayaran/Resi = "+"skibiditoilet123"+"<br>"+"<br>"+"PESANAN DITERIMA, TERIMAKASIH SUDAH BERBELANJA :]");
+
+</script>

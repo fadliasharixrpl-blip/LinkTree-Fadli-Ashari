@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+.container video{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.profile>img {
+    width: 150px;
+    height: 150px;
+    border: 3px solid black;
+    border-radius: 50%;
+}
+
+.profile>p {
+    font-size: 30px;
+    color: black;
+    background-color: white;
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 50px;
+    font-family: font;
+    letter-spacing: 2px;
+}
+
+@font-face {
+  font-family: 'font';
+  src: url('latihan+tugas/Kelas 11/bahanProject/Angelic\ Peace.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.link {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 150px;
+    font-family: font;
+}
+
+  .link>a {
+    font-size: 20px;
+    color: black;
+    background-color: white;
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 20px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    text-align: center;
+    margin: 5px;
+  }
